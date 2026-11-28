@@ -3,7 +3,7 @@
 **Effective date:** 19 November 2026
 **Application:** DevOps Interview AI (`com.devopsai.interview`)
 **Developer:** Geekoji Network — https://geekojinet.work/about
-**Contact:** admin@geekojinet.work
+**Contact:** team@geekojinet.work
 
 ---
 
@@ -103,6 +103,6 @@ see [PRIVACY.md](PRIVACY.md).
 
 ## 10. Contact
 
-Questions about these terms, or commercial licensing: **admin@geekojinet.work**
+Questions about these terms, or commercial licensing: **team@geekojinet.work**
 
 Project: https://github.com/AI-DevOps-Interview-Avatar

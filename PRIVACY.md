@@ -3,7 +3,7 @@
 **Effective date:** 20 November 2026
 **Application:** DevOps Interview AI (`com.devopsai.interview`)
 **Developer:** Geekoji Network — https://geekojinet.work/about
-**Contact:** admin@geekojinet.work
+**Contact:** team@geekojinet.work
 
 ---
 
@@ -126,4 +126,4 @@ against the previous text.
 
 ## Contact
 
-Questions about this policy: **admin@geekojinet.work**
+Questions about this policy: **team@geekojinet.work**
